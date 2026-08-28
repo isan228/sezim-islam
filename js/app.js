@@ -56,7 +56,6 @@
     renderCalendar();
     renderChoices();
     renderTiming();
-    renderDress();
 
     if (data.music) {
       $("#bgMusic").src = data.music;
@@ -96,18 +95,6 @@
           </div>
         </article>`
       )
-      .join("");
-  }
-
-  function renderDress() {
-    const dress = data.dress;
-    if (!dress) return;
-    if ($("#dressTitle")) $("#dressTitle").textContent = dress.title;
-    if ($("#dressText")) $("#dressText").textContent = dress.text;
-    const pal = $("#palette");
-    if (!pal) return;
-    pal.innerHTML = (dress.colors || [])
-      .map((c) => `<span class="swatch" style="background:${c}"></span>`)
       .join("");
   }
 
@@ -171,7 +158,7 @@
       },
       { root, threshold: 0.12, rootMargin: "0px 0px -8% 0px" }
     );
-    document.querySelectorAll(".reveal, .stagger-in, .timing-item, .palette").forEach((el) => io.observe(el));
+    document.querySelectorAll(".reveal, .stagger-in, .timing-item").forEach((el) => io.observe(el));
   }
 
   function motion() {
@@ -280,7 +267,7 @@
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = "sezim-islam.ics";
+    a.download = "islam-sezim.ics";
     a.click();
     URL.revokeObjectURL(url);
   }

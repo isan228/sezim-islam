@@ -4,11 +4,11 @@
 window.INVITE = {
   bride: "Сезим",
   groom: "Ислам",
-  name: "Сезим & Ислам",
+  name: "Ислам & Сезим",
   eventShort: "Үйлөнүү той",
-  event: "Үйлөнүү тойюна",
+  event: "Үйлөнүү тоюна",
   invitedLine: "Сиздерди",
-  brideLine: "Сезим Исламдын",
+  brideLine: "Ислам & Сезимдин",
   callLine: "Чакырабыз!",
   dateISO: "2026-09-28T16:00:00",
   dateLabel: "28 сентябрь 2026",
@@ -67,11 +67,6 @@ window.INVITE = {
       icon: "img/icons/glasses.png"
     }
   ],
-  dress: {
-    title: "Дресс-код",
-    text: "Классикалык стиль",
-    colors: ["#f6f0e3", "#c4a35a", "#6b2a2a", "#3f3d2a", "#d8c4a0"]
-  },
   adminPin: "2026",
   rsvp: {
     pantryId: ""
