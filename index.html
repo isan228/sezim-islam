@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f3ebe0" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>Сезим & Ислам — Үйлөнүү той</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Forum&family=Great+Vibes&family=Manrope:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="phone">
+    <div class="app" id="app">
+      <div class="start-screen" id="startScreen">
+        <img class="deco shyrdak start-shyrdak" src="img/shyrdak.png" alt="" />
+        <img class="deco drape start-drape" src="img/drape.png" alt="" />
+        <img class="deco landscape start-landscape" src="img/landscape.png" alt="" />
+        <img class="deco flowers start-flowers" src="img/gypsophila.png" alt="" />
+        <div class="start-copy">
+          <p class="start-kicker" id="startKicker">Үйлөнүү той</p>
+          <h2 class="start-name" id="startName">
+            <span id="startBride">Сезим</span>
+            <em>&amp;</em>
+            <span id="startGroom">Ислам</span>
+          </h2>
+        </div>
+        <button class="seal" id="openBtn" type="button" aria-label="Чакырууну ачуу">
+          <img src="img/seal.png" alt="" />
+          <span id="sealText">Басыңыз</span>
+        </button>
+      </div>
+
+      <button class="music-btn" id="musicBtn" type="button" hidden aria-label="Музыка">♪</button>
+      <audio id="bgMusic" loop preload="none"></audio>
+
+      <main class="invite">
+        <svg class="scroll-curve" id="scrollCurve" viewBox="0 0 100 400" preserveAspectRatio="none" aria-hidden="true">
+          <path class="curve-track" d="M72 8 C 90 48, 22 86, 68 124 C 96 162, 18 200, 64 238 C 92 276, 26 314, 74 352 C 90 376, 48 392, 70 396" />
+          <path class="curve-fill" id="scrollFill" d="M72 8 C 90 48, 22 86, 68 124 C 96 162, 18 200, 64 238 C 92 276, 26 314, 74 352 C 90 376, 48 392, 70 396" />
+        </svg>
+        <span class="scroll-bead" id="scrollBead" aria-hidden="true">
+          <svg viewBox="0 0 12 12">
+            <path d="M6 10.4C6 10.4 1.4 7.2 1.4 4.3A2.5 2.5 0 0 1 4.3 1.6c.8 0 1.4.4 1.7 1 .3-.6.9-1 1.7-1a2.5 2.5 0 0 1 2.9 2.7c0 2.9-4.6 6.1-4.6 6.1z"/>
+          </svg>
+        </span>
+
+        <header class="hero">
+          <img class="deco shyrdak" data-speed="-0.18" src="img/shyrdak.png" alt="" />
+          <img class="deco drape" data-speed="0.16" src="img/drape.png" alt="" />
+          <img class="deco landscape" data-speed="0.32" id="heroMedia" src="img/landscape.png" alt="" />
+          <img class="deco flowers" data-speed="-0.22" src="img/gypsophila.png" alt="" />
+          <div class="hero-content couple-hero">
+            <p class="kicker reveal-hero" id="heroKicker">Үйлөнүү той</p>
+            <div class="name-frame reveal-hero d1">
+              <p class="couple-first" id="heroBride">Сезим</p>
+              <span class="couple-amp">&amp;</span>
+              <p class="couple-second" id="heroGroom">Ислам</p>
+            </div>
+            <img class="heart-line reveal-hero d2" src="img/icons/heart.png" alt="" />
+            <p class="hero-date reveal-hero d3" id="heroDateLine">28 сентябрь 2026 · 16:00</p>
+          </div>
+          <div class="scroll-hint">
+            <span class="chevron"></span>
+            <span>ылдый сыдырыңыз</span>
+          </div>
+        </header>
+
+        <section class="sec letter-sec">
+          <article class="letter reveal scale-in">
+            <img class="letter-heart" src="img/icons/heart.png" alt="" />
+            <p class="eyebrow" id="invitedLine">Сиздерди</p>
+            <p class="bride-line" id="brideLine">Сезим Исламдын</p>
+            <h2 class="event-title" id="eventType">Үйлөнүү тойюна</h2>
+            <p class="call-line" id="callLine">Чакырабыз!</p>
+            <span class="ornament" aria-hidden="true"></span>
+            <p class="hosts-label" id="hostsLabel">Той ээлери</p>
+            <h3 class="script-name" id="heroName">Бакыт Гульниза</h3>
+            <p class="blessing" id="eventBlessing">Ак ниеттен, жаркын келечекке...</p>
+          </article>
+        </section>
+
+        <section class="sec">
+          <div class="meta reveal scale-in">
+            <div class="meta-col">
+              <strong id="metaDay">28</strong>
+              <span id="metaMonth">Сентябрь</span>
+              <em id="metaYear">2026</em>
+            </div>
+            <span class="meta-line"></span>
+            <div class="meta-col time">
+              <svg class="meta-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.4"/>
+                <path d="M12 7v5.2l3.2 1.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+              </svg>
+              <strong id="metaTime">16:00</strong>
+            </div>
+            <span class="meta-line"></span>
+            <div class="meta-col place">
+              <span id="metaPlaceLabel">Ресторан</span>
+              <strong id="metaPlace">Асман</strong>
+            </div>
+          </div>
+          <a class="address reveal from-up" id="addressLine" href="https://2gis.kg/bishkek/geo/70000001039576605/74.637695,42.839003" target="_blank" rel="noopener">
+            <svg class="pin" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 22s7-7.2 7-12.2A7 7 0 0 0 5 9.8C5 14.8 12 22 12 22z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="12" cy="9.8" r="2.2" fill="currentColor"/>
+            </svg>
+            <span id="addressText">Дарек: Бишкек, 7-апрель көчөсү 174/1</span>
+          </a>
+        </section>
+
+        <section class="sec">
+          <h2 class="section-title reveal from-up" id="calendarTitle">Сентябрь 2026</h2>
+          <div class="cal reveal scale-in" id="calendar"></div>
+        </section>
+
+        <section class="sec">
+          <h2 class="section-title reveal from-up" id="countdownTitle">Тойго чейин</h2>
+          <div class="countdown stagger-in" id="countdown">
+            <div class="count-card"><strong id="days">00</strong><span id="labelDays">күн</span></div>
+            <div class="count-card"><strong id="hours">00</strong><span id="labelHours">саат</span></div>
+            <div class="count-card"><strong id="minutes">00</strong><span id="labelMinutes">мүнөт</span></div>
+            <div class="count-card"><strong id="seconds">00</strong><span id="labelSeconds">сек</span></div>
+          </div>
+          <button class="gold-btn reveal from-up" id="icsBtn" type="button">Календарга кошуу</button>
+        </section>
+
+        <section class="sec" id="timing">
+          <h2 class="section-title reveal from-up" id="timingTitle">Тойдун тартиби</h2>
+          <div class="timing" id="timingList"></div>
+        </section>
+
+        <section class="sec" id="place">
+          <h2 class="section-title reveal from-left" id="whereTitle">Банкет залы</h2>
+          <article class="place-card reveal scale-in">
+            <div class="venue-photo">
+              <img id="venuePhoto" src="img/venue.jpg" alt="Asman Celebrity Hall">
+            </div>
+            <div class="venue-body">
+              <p class="place-time" id="venueName">Asman Celebrity Hall</p>
+              <h3 id="venuePlace">Ресторан Асман</h3>
+              <p class="place" id="venueType">Банкет залы</p>
+              <p class="addr" id="venueStreet">7-апрель көчөсү</p>
+              <p class="addr" id="venueCity">Кок-Жар ж/м, Октябрь району, Бишкек</p>
+            </div>
+          </article>
+          <a class="gold-btn reveal from-left" id="mapBtn" href="https://2gis.kg/bishkek/geo/70000001039576605/74.637695,42.839003" target="_blank" rel="noopener">2GIS'те көрсөтүү</a>
+          <a class="ghost-btn reveal from-right" id="routeBtn" href="https://2gis.kg/bishkek/directions/to/70000001039576605" target="_blank" rel="noopener">Маршрутту көрсөтүү</a>
+        </section>
+
+        <section class="sec" id="dress">
+          <h2 class="section-title reveal from-up" id="dressTitle">Дресс-код</h2>
+          <p class="section-sub" id="dressText">Классикалык стиль, жылуу пастель жана алтын</p>
+          <div class="palette reveal scale-in" id="palette"></div>
+        </section>
+
+        <section class="sec" id="rsvp">
+          <form class="rsvp-form reveal scale-in" id="rsvpForm">
+            <span class="ornament" aria-hidden="true"></span>
+            <h2 class="section-title" id="formTitle">Конок анкетасы</h2>
+
+            <label class="field">
+              <span id="nameLabel">Сиздин атыңыз:</span>
+              <input id="guestName" name="name" type="text" placeholder="атыңыз" required autocomplete="name" />
+            </label>
+
+            <p class="field-label" id="attendLabel">Келе аласызбы?</p>
+            <div class="choices" id="attendChoices"></div>
+
+            <label class="field people-field" id="peopleWrap">
+              <span id="peopleLabel">Адам саны:</span>
+              <div class="stepper">
+                <button type="button" id="minus" aria-label="азыраак">−</button>
+                <input id="peopleCount" name="people" type="number" min="1" max="20" value="1" />
+                <button type="button" id="plus" aria-label="көбүрөөк">+</button>
+              </div>
+            </label>
+
+            <button class="gold-btn" type="submit" id="submitBtn">Жөнөтүү</button>
+            <p class="rsvp-thanks" id="rsvpThanks"></p>
+          </form>
+        </section>
+
+        <footer class="footer reveal from-up">
+          <p class="hosts" id="hosts">Той ээлери · Бакыт Гульниза</p>
+          <p class="blessing" id="footerBlessing">Ак ниеттен, жаркын келечекке...</p>
+        </footer>
+
+        <div class="sticky-rsvp">
+          <a class="gold-btn" href="#rsvp" id="stickyRsvp">Анкетаны толтуруу</a>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

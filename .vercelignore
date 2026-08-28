@@ -1,0 +1,9 @@
+server.py
+data/
+__pycache__/
+.vercel
+.git
+*.pyc
+.DS_Store
+Thumbs.db
+*.log
