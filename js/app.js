@@ -58,8 +58,11 @@
     renderTiming();
 
     if (data.music) {
-      $("#bgMusic").src = data.music;
+      const music = $("#bgMusic");
+      music.src = data.music;
+      music.preload = "auto";
       $("#musicBtn").hidden = false;
+      playMusic(true);
     }
   }
 
@@ -272,32 +275,44 @@
     URL.revokeObjectURL(url);
   }
 
+  function playMusic(fromStart) {
+    const music = $("#bgMusic");
+    const btn = $("#musicBtn");
+    if (!data.music || !music) return Promise.resolve();
+    if (!music.src) music.src = data.music;
+    if (fromStart) music.currentTime = 0;
+    return music.play().then(() => {
+      if (btn) btn.classList.add("is-on");
+    }).catch(() => {});
+  }
+
   function openInvite() {
     $("#startScreen").classList.add("is-gone");
     $(".app").classList.add("is-open");
     $(".phone").classList.add("is-open");
     reveal();
     motion();
-    const music = $("#bgMusic");
-    if (data.music) {
-      music.play().catch(() => {});
-      $("#musicBtn").classList.add("is-on");
-    }
+    playMusic($("#bgMusic").paused);
   }
 
   function bind() {
     $("#openBtn").addEventListener("click", openInvite);
     $("#icsBtn").addEventListener("click", addToCalendar);
-    $("#musicBtn").addEventListener("click", () => {
+    $("#musicBtn").addEventListener("click", (e) => {
+      e.stopPropagation();
       const music = $("#bgMusic");
       if (music.paused) {
-        music.play();
-        $("#musicBtn").classList.add("is-on");
+        playMusic(music.currentTime > 0.4 ? false : true);
       } else {
         music.pause();
         $("#musicBtn").classList.remove("is-on");
       }
     });
+    const unlock = (e) => {
+      if (e.target.closest("#musicBtn")) return;
+      playMusic(true);
+    };
+    document.addEventListener("pointerdown", unlock, { once: true, passive: true });
 
     $("#attendChoices").addEventListener("change", (e) => {
       document.querySelectorAll(".choice").forEach((el) => el.classList.remove("is-on"));
