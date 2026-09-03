@@ -10,9 +10,9 @@ window.INVITE = {
   invitedLine: "Сиздерди",
   brideLine: "Ислам & Сезимдин",
   callLine: "Чакырабыз!",
-  dateISO: "2026-09-28T16:00:00",
+  dateISO: "2026-09-28T17:00:00",
   dateLabel: "28 сентябрь 2026",
-  time: "16:00",
+  time: "17:00",
   day: "28",
   month: "Сентябрь",
   year: "2026",
@@ -44,24 +44,24 @@ window.INVITE = {
   mapOrgId: "70000001039576605",
   routeUrl: "https://2gis.kg/bishkek/directions/to/70000001039576605",
   telegramAlbum: "",
-  music: "",
+  music: "music.mp3",
   hostsLabel: "Той ээлери",
   hosts: "Бакыт Гульниза",
   timing: [
     {
-      time: "16:00",
+      time: "17:00",
       title: "Конокторду тосуп алуу",
       text: "Сиздерди жылуу күтөбүз",
       icon: "img/icons/arch.png"
     },
     {
-      time: "16:30",
+      time: "17:30",
       title: "Тойдун башталышы",
       text: "Дасторкон жана куттуктоолор",
       icon: "img/icons/table.png"
     },
     {
-      time: "18:00",
+      time: "19:00",
       title: "Кечки программа",
       text: "Бий, торт жана жакшы маанай",
       icon: "img/icons/glasses.png"
